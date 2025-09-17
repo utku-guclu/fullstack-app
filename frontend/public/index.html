@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Form | แบบฟอร์มติดต่อ</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="form-container">
+            <h1>Contact Us</h1>
+            <h2>ติดต่อเรา</h2>
+            
+            <form id="contactForm" class="contact-form">
+                <div class="form-group">
+                    <label for="name">Name / ชื่อ:</label>
+                    <input type="text" id="name" name="name" required 
+                           placeholder="Enter your name / กรอกชื่อของคุณ">
+                </div>
+                
+                <div class="form-group">
+                    <label for="email">Email / อีเมล:</label>
+                    <input type="email" id="email" name="email" required 
+                           placeholder="Enter your email / กรอกอีเมลของคุณ">
+                </div>
+                
+                <div class="form-group">
+                    <label for="subject">Subject / หัวข้อ:</label>
+                    <input type="text" id="subject" name="subject" 
+                           placeholder="Enter subject / กรอกหัวข้อ">
+                </div>
+                
+                <div class="form-group">
+                    <label for="message">Message / ข้อความ:</label>
+                    <textarea id="message" name="message" rows="5" required 
+                              placeholder="Enter your message / กรอกข้อความของคุณ"></textarea>
+                </div>
+                
+                <button type="submit" class="submit-btn">
+                    Send Message / ส่งข้อความ
+                </button>
+            </form>
+            
+            <div id="result" class="result-message"></div>
+        </div>
+        
+        <div class="info-container">
+            <h3>Application Information</h3>
+            <h4>ข้อมูลแอปพลิเคชัน</h4>
+            <p><strong>Frontend:</strong> HTML, CSS, JavaScript served by Nginx</p>
+            <p><strong>Backend:</strong> Node.js with Express</p>
+            <p><strong>Database:</strong> MySQL</p>
+            <p><strong>Containerization:</strong> Docker & Docker Compose</p>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
